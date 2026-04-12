@@ -1,14 +1,9 @@
 # Research_Agent
 The Generative AI Research Assistant is an intelligent tool built with LangGraph, Groq's LLaMA 3, and Tavily Search API that automates topic research, document summarization, and confidence scoring
 
-
-markdown
-Copy code
 ## Generative AI Research Agent
 
 This is an intelligent AI assistant that helps you **do research** on any topic. It reads your question, searches online and in academic papers, and gives you a detailed, clear answer — just like a real research assistant.
-
----
 
 # What It Can Do
 
@@ -20,8 +15,6 @@ This is an intelligent AI assistant that helps you **do research** on any topic.
 ✅ Give confidence scores for each answer  
 ✅ Show everything in a simple web app  
 
----
-
 # Example Research Question
 
 > "What is the impact of AI on healthcare diagnostics in the last 5 years?"
@@ -32,16 +25,12 @@ The agent will:
 - Combine all findings
 - Write a clean report with citations and confidence levels
 
----
-
 # What You’ll See
 
 - **Text box** to type your question  
 - **Live progress** get the output 
 - **Downloadable report** with all findings  
 - **Easy-to-use web interface**
-
----
 
 # Tools Used
 
@@ -50,8 +39,6 @@ The agent will:
 - **Tavily API**
 - **arXiv / Semantic Scholar** 
 - **Streamlit**
-
----
 
 # How to Use
 
