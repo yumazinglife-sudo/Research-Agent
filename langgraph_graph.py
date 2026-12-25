@@ -405,7 +405,22 @@ def synthesizer_node(state: ResearchState) -> Dict:
         partial_summaries
     )[:Config.MAX_CONTEXT_CHARS]
 
-    overall_confidence = (
+    # Calculate weighted overall confidence
+    if confidence_scores:
+        weights = [
+            1.5 if score >= 80 else
+            1.0 if score >= 50 else
+            0.5
+            for score in confidence_scores
+        ]
+
+        overall_confidence = round(
+            sum(s * w for s, w in zip(confidence_scores, weights))
+            / sum(weights),
+            2
+        )
+    else:
+        overall_confidence = 0.0
         sum(confidence_scores) / len(confidence_scores)
         if confidence_scores
         else 0.0
